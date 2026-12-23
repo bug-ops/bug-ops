@@ -1,92 +1,36 @@
-# Hi, I'm Andrei
-
-**Rust Performance Engineer | AI Tooling Architect**
-
-I build high-performance systems that solve real problems.
-My work spans from SIMD-accelerated parsers to AI agent
-infrastructure—always with a focus on measurable impact.
-
----
-
-## Open Source Contributions
-
-Core contributor to foundational AI infrastructure:
-
-| Project | Contributions | |
-| --------- | --------------- | :-: |
-| [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | Elicitation support, context-aware completion | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [restatedev/restate](https://github.com/restatedev/restate) | Shell completion for restatectl | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [zed-industries/extensions](https://github.com/zed-industries/extensions) | Deps extension | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-
----
-
-## AI Agent Infrastructure
-
-> [!NOTE]
-> Tools that make AI agents cheaper and smarter.
-
-| Project | What it does | Impact | |
-| --------- | -------------- | -------- | :-: |
-| [mcp-execution](https://github.com/bug-ops/mcp-execution) | MCP servers → standalone TypeScript tools | **98% token savings** | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [claude-plugins](https://github.com/bug-ops/claude-plugins) | 8 specialized Rust agents for Claude Code | Full dev lifecycle coverage | ![Shell](https://img.shields.io/badge/-Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
-| [codex-plugins](https://github.com/bug-ops/codex-plugins) | Portable Codex plugin monorepo | Reusable developer workflows | ![Codex](https://img.shields.io/badge/-Codex-111111?style=flat-square) |
-| [mcpls](https://github.com/bug-ops/mcpls) | MCP ↔ LSP bridge | Semantic code intelligence for AI | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [pjs](https://github.com/bug-ops/pjs) | Priority JSON Streaming + SIMD | **6x faster** than standard parsers | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [tap-mcp-bridge](https://github.com/bug-ops/tap-mcp-bridge) | Visa TAP + MCP integration | Secure payment auth for AI agents | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [zeph](https://github.com/bug-ops/zeph) | Extensible AI agent runtime with local LLM | Pluggable skills + multi-channel | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-
-> [!TIP]
-> Start with [mcp-execution](https://github.com/bug-ops/mcp-execution)
-> it's the foundation for token-efficient AI workflows.
-
-## High-Performance Parsers
-
-> [!NOTE]
-> When standard libraries aren't fast enough.
-
-| Project | What it does | Impact | |
-| --------- | -------------- | -------- | :-: |
-| [exarch](https://github.com/bug-ops/exarch) | Memory-safe archive extraction, TAR/ZIP | **Zero CVEs** · replaces vulnerable libs | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square)![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) |
-| [fast-yaml](https://github.com/bug-ops/fast-yaml) | YAML 1.2.2, zero unsafe, built-in linter | **14x faster** than PyYAML | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square)![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) |
-| [feedparser-rs](https://github.com/bug-ops/feedparser-rs) | RSS/Atom/JSON Feed + all extensions | **213 MB/s** · 94x faster | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square)![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) |
-| [pyhdb-rs](https://github.com/bug-ops/pyhdb-rs) | SAP HANA driver with Arrow + async | Polars/pandas integration | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square)![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-| [scrape-rs](https://github.com/bug-ops/scrape-rs) | HTML parsing + CSS selectors, SIMD | **50x faster** than BeautifulSoup | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square)![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square)![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) |
-
-> [!IMPORTANT]
-> All have Python bindings — drop-in replacements for existing code.
-> exarch, fast-yaml, feedparser-rs, and scrape-rs also have Node.js bindings.
-
-## Developer Tools
-
-> [!NOTE]
-> Tools I wish existed.
-
-| Project | What it does | Impact | |
-| --------- | -------------- | -------- | :-: |
-| [deps-lsp](https://github.com/bug-ops/deps-lsp) | Universal dependency management LSP | Cargo + npm + PyPI | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [deps-zed](https://github.com/bug-ops/deps-zed) | Zed extension for deps-lsp | Version hints + diagnostics | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [helix-trainer](https://github.com/bug-ops/helix-trainer) | FSRS spaced repetition for Helix | **30% fewer** reviews than Anki | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-
----
-
-## Archive
-
-> [!NOTE]
-> Completed projects no longer in active development.
-
-| Project | What it was | |
-| --------- | ------------- | :-: |
-| [vkteams-bot](https://github.com/bug-ops/vkteams-bot) | VK Teams Bot ecosystem: CLI + MCP + vector storage | ![Rust](https://img.shields.io/badge/-Rust-CE422B?logo=rust&logoColor=white&style=flat-square) |
-| [vkteams-bot-clj](https://github.com/bug-ops/vkteams-bot-clj) | VK Teams Bot implementation | ![Clojure](https://img.shields.io/badge/-Clojure-5881D8?logo=clojure&logoColor=white&style=flat-square) |
-
-![Metrics](https://metrics.lecoq.io/?template=classic&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&config.timezone=Europe%2FBelgrade)
-
----
-
 <p align="center">
-Building infrastructure for AI agents that doesn't waste context on ceremony.
+<a href="https://github.com/bug-ops?tab=repositories"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/hero.svg"><img src="./assets/hero.svg" width="100%" align="top" alt="Andrei G. Projects across several ecosystems: AI agents, developer tools, data, SAP. The picture shows agentic development as a quasar, a black hole that turns infalling matter into light: ideas and bugs fall in, finished work leaves along its axis as patches, merges and published versions, while feature, build, test, fix, release and refine keep circling."></picture></a>
 </p>
 
+### Tools
+
 <p align="center">
-<a href="https://github.com/bug-ops?tab=repositories">View All Projects →</a>
+<picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/tools.svg"><img src="./assets/tools.svg" width="100%" align="top" alt="Rust, Go, TypeScript, Python, WebAssembly, Tokio, SAP, Claude, Model Context Protocol, Ollama, Polars, SQLite, PostgreSQL, Docker, GitHub Actions, OpenTelemetry, Helix, Zed."></picture>
 </p>
+
+### Agent tooling
+
+<p align="center">
+<a href="https://github.com/bug-ops/zeph"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/zeph.svg"><img src="./assets/zeph.svg" width="100%" align="top" alt="zeph, agent runtime. AI agent with typed graph memory. It follows causal links between decisions, so it can answer why something was chosen."></picture></a>
+<a href="https://github.com/bug-ops/mcpls"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/mcpls.svg"><img src="./assets/mcpls.svg" width="50%" align="top" alt="mcpls, code intelligence. Bridges MCP to language servers, so an agent reads types and diagnostics instead of guessing. 31 MCP tools."></picture></a><a href="https://github.com/bug-ops/mcp-execution"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/mcp-execution.svg"><img src="./assets/mcp-execution.svg" width="50%" align="top" alt="mcp-execution, tools as code. Generates a typed TypeScript SDK from an MCP server. On a 9-tool fixture server, 20 separate calls put 1,380 bytes into the context and one script puts 438."></picture></a>
+<a href="https://github.com/bug-ops/claude-plugins"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/dev-agents.svg"><img src="./assets/dev-agents.svg" width="50%" align="top" alt="dev-agents, agent team. Claude Code plugin that routes a task through a chain of agents with mandatory review gates. 15 agents, 10 task chains, 6 language stacks."></picture></a><a href="https://github.com/bug-ops/deps-lsp"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/deps-lsp.svg"><img src="./assets/deps-lsp.svg" width="50%" align="top" alt="deps-lsp, dependencies. Checks dependencies against registries, OSV and license policy, in the editor and in CI, for 15 package ecosystems."></picture></a>
+</p>
+
+### Editor practice and agent payments
+
+<p align="center">
+<a href="https://github.com/bug-ops/helix-trainer"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/helix-trainer.svg"><img src="./assets/helix-trainer.svg" width="50%" align="top" alt="helix-trainer, terminal game. Teaches Helix keybindings on real editing tasks, and brings a command back before you forget it. 195 scenarios on the real helix-core, offline."></picture></a><a href="https://github.com/bug-ops/tap-mcp-bridge"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/tap-mcp-bridge.svg"><img src="./assets/tap-mcp-bridge.svg" width="50%" align="top" alt="tap-mcp-bridge, agent payments. Lets an AI agent prove who it is to a merchant and pay, over Visa’s Trusted Agent Protocol. Rust library and MCP server, RFC 9421 signatures."></picture></a>
+</p>
+
+### Data and parsers
+
+<p align="center">
+<a href="https://github.com/bug-ops/pyhdb-rs"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/pyhdb-rs.svg"><img src="./assets/pyhdb-rs.svg" width="33.33%" align="top" alt="pyhdb-rs. SAP HANA from Python without the SAP client. Query results land directly in Polars or pandas."></picture></a><a href="https://github.com/bug-ops/exarch"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/exarch.svg"><img src="./assets/exarch.svg" width="33.33%" align="top" alt="exarch. For archives you did not create. Path traversal, symlink escapes and zip bombs are rejected by default."></picture></a><a href="https://github.com/bug-ops/pjs"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/pjs.svg"><img src="./assets/pjs.svg" width="33.33%" align="top" alt="pjs. Streams JSON in order of importance, so a page is usable before the last byte arrives."></picture></a>
+<a href="https://github.com/bug-ops/feedparser-rs"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/feedparser-rs.svg"><img src="./assets/feedparser-rs.svg" width="33.33%" align="top" alt="feedparser-rs. Reads RSS, Atom and JSON Feed, including the broken ones that real sites publish."></picture></a><a href="https://github.com/bug-ops/fast-yaml"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/fast-yaml.svg"><img src="./assets/fast-yaml.svg" width="33.33%" align="top" alt="fast-yaml. Parses, formats and lints YAML on the command line. Libraries for Rust, Python and Node.js."></picture></a><a href="https://github.com/bug-ops/scrape-rs"><picture><source media="(max-width: 600px)" width="100%" srcset="https://github.com/bug-ops/bug-ops/raw/main/assets/phone/scrape-rs.svg"><img src="./assets/scrape-rs.svg" width="33.33%" align="top" alt="scrape-rs. The same HTML parser and CSS selectors in Rust, Python, Node.js and the browser."></picture></a>
+</p>
+
+### Merged upstream
+
+- **[MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk)**: elicitation support ([#332](https://github.com/modelcontextprotocol/rust-sdk/pull/332)) and context-aware completion ([#396](https://github.com/modelcontextprotocol/rust-sdk/pull/396))
+- **[Restate](https://github.com/restatedev/restate)**: shell completion for `restate` ([#3527](https://github.com/restatedev/restate/pull/3527)) and `restatectl` ([#3534](https://github.com/restatedev/restate/pull/3534))
+- **[Zed extensions](https://github.com/zed-industries/extensions)**: the Deps language server ([#4226](https://github.com/zed-industries/extensions/pull/4226)), built in [deps-zed](https://github.com/bug-ops/deps-zed)
