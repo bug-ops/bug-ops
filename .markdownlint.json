@@ -1,8 +1,13 @@
 {
+    "MD013": false,
     "MD033": {
         "allowed_elements": [
             "p",
-            "a"
+            "a",
+            "picture",
+            "source",
+            "img"
         ]
-    }
+    },
+    "MD041": false
 }
